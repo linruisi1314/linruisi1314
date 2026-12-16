@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>登录 · 企业数据资产目录与质量巡检助手</title>
+<style>
+:root{--blue:#1f4e79;--lblue:#4472C4;--bg:#f5f7fa;--card:#fff;--ink:#222;--red:#C00000}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Microsoft YaHei","PingFang SC",sans-serif;background:linear-gradient(135deg,#1f4e79,#4472C4);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+.login{width:100%;max-width:420px;background:#fff;border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.2);padding:38px 36px}
+.brand{text-align:center;margin-bottom:26px}
+.brand .logo{width:56px;height:56px;border-radius:14px;background:linear-gradient(135deg,#1f4e79,#4472C4);display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+.brand h1{font-size:20px;color:#1f4e79;margin:0 0 6px}
+.brand p{font-size:12px;color:#888;margin:0;line-height:1.6}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:13px;color:#555;margin-bottom:6px}
+.field input{width:100%;padding:11px 13px;border:1px solid #ccd4de;border-radius:8px;font-size:14px;outline:none;transition:.2s}
+.field input:focus{border-color:#4472C4;box-shadow:0 0 0 3px rgba(68,114,196,.15)}
+button.login-btn{width:100%;padding:12px;background:linear-gradient(135deg,#1f4e79,#4472C4);color:#fff;border:none;border-radius:8px;font-size:15px;font-weight:600;cursor:pointer;margin-top:6px;transition:.2s}
+button.login-btn:hover{opacity:.92}
+.msg{min-height:20px;margin-top:12px;font-size:13px;text-align:center}
+.msg.err{color:var(--red)}
+.msg.ok{color:#2e7d32}
+.demo{margin-top:20px;background:#f0f5fc;border:1px dashed #a9c2e0;border-radius:8px;padding:12px 14px;font-size:12px;color:#1f4e79;line-height:1.9}
+.demo b{color:#C00000}
+.foot{text-align:center;color:#aaa;font-size:11px;margin-top:18px}
+</style>
+</head>
+<body>
+<div class="login">
+  <div class="brand">
+    <div class="logo">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="18" cy="17" r="3"/></svg>
+    </div>
+    <h1>企业数据资产目录与质量巡检助手</h1>
+    <p>题目A · 202364096 林睿思 · 23级大数据（数据管理方向）3班<br>请登录以访问数据资产目录与质量巡检系统</p>
+  </div>
+
+  <div class="field">
+    <label for="user">学号 / 用户名</label>
+    <input type="text" id="user" placeholder="请输入学号" autocomplete="username" value="202364096">
+  </div>
+  <div class="field">
+    <label for="pass">密码</label>
+    <input type="password" id="pass" placeholder="请输入密码" autocomplete="current-password">
+  </div>
+  <button class="login-btn" onclick="doLogin()">登 录</button>
+  <div class="msg" id="msg"></div>
+
+  <div class="demo">
+    <b>演示账号（供老师核验登录）</b><br>
+    用户名：<b>202364096</b>　密码：<b>202364096</b><br>
+    或使用：用户名 <b>admin</b>　密码 <b>admin123</b>
+  </div>
+  <div class="foot">本系统为课程作业演示，数据为脱敏样本 · GitHub Pages 静态站点</div>
+</div>
+
+<script>
+function doLogin(){
+  var u=document.getElementById('user').value.trim();
+  var p=document.getElementById('pass').value.trim();
+  var msg=document.getElementById('msg');
+  var ok=(u==='202364096'&&p==='202364096')||(u==='admin'&&p==='admin123');
+  if(ok){
+    msg.className='msg ok';msg.textContent='登录成功，正在跳转…';
+    sessionStorage.setItem('auth','1');
+    sessionStorage.setItem('user',u);
+    sessionStorage.setItem('time',new Date().toLocaleString('zh-CN'));
+    setTimeout(function(){location.href='app.html';},400);
+  }else{
+    msg.className='msg err';msg.textContent='账号或密码错误，请重试（见下方演示账号）';
+  }
+}
+document.getElementById('pass').addEventListener('keydown',function(e){if(e.key==='Enter')doLogin();});
+</script>
+</body>
+</html>
