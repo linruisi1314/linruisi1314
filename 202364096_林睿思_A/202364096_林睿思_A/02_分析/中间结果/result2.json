@@ -1,0 +1,464 @@
+{
+  "six_counts": {
+    "EMPTY": 2301,
+    "DUP": 500,
+    "ORPHAN": 782,
+    "FORMAT": 2331,
+    "AMOUNT": 1564,
+    "TIME": 475
+  },
+  "any_problem": 7066,
+  "ledger": [
+    {
+      "line": 587,
+      "order_id": "O202604988",
+      "line_no": "1",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 1525,
+      "order_id": "O202604436",
+      "line_no": "3",
+      "six": [
+        "DUP"
+      ],
+      "rules": [
+        "R1"
+      ]
+    },
+    {
+      "line": 2525,
+      "order_id": "O202517246",
+      "line_no": "1",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 3718,
+      "order_id": "O202501200",
+      "line_no": "2",
+      "six": [
+        "ORPHAN"
+      ],
+      "rules": [
+        "R6"
+      ]
+    },
+    {
+      "line": 4322,
+      "order_id": "O202617216",
+      "line_no": "1",
+      "six": [
+        "ORPHAN"
+      ],
+      "rules": [
+        "R6"
+      ]
+    },
+    {
+      "line": 5200,
+      "order_id": "O202504860",
+      "line_no": "1",
+      "six": [
+        "TIME"
+      ],
+      "rules": [
+        "R8"
+      ]
+    },
+    {
+      "line": 5668,
+      "order_id": "O202506530",
+      "line_no": "2",
+      "six": [
+        "ORPHAN",
+        "FORMAT"
+      ],
+      "rules": [
+        "R4",
+        "R5"
+      ]
+    },
+    {
+      "line": 6611,
+      "order_id": "O202516205",
+      "line_no": "1",
+      "six": [
+        "ORPHAN"
+      ],
+      "rules": [
+        "R6"
+      ]
+    },
+    {
+      "line": 7439,
+      "order_id": "O202606689",
+      "line_no": "1",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 7710,
+      "order_id": "O202501412",
+      "line_no": "1",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 8058,
+      "order_id": "O202500970",
+      "line_no": "2",
+      "six": [
+        "FORMAT"
+      ],
+      "rules": [
+        "R4"
+      ]
+    },
+    {
+      "line": 8248,
+      "order_id": "O202516601",
+      "line_no": "1",
+      "six": [
+        "AMOUNT"
+      ],
+      "rules": [
+        "R9"
+      ]
+    },
+    {
+      "line": 8926,
+      "order_id": "O202511011",
+      "line_no": "1",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 9536,
+      "order_id": "O202503713",
+      "line_no": "1",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 9647,
+      "order_id": "O202510832",
+      "line_no": "3",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 9947,
+      "order_id": "O202516718",
+      "line_no": "1",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 10858,
+      "order_id": "O202609052",
+      "line_no": "2",
+      "six": [
+        "DUP"
+      ],
+      "rules": [
+        "R1"
+      ]
+    },
+    {
+      "line": 12257,
+      "order_id": "O202617331",
+      "line_no": "1",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 13927,
+      "order_id": "O202612881",
+      "line_no": "1",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 14079,
+      "order_id": "O202603660",
+      "line_no": "2",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 14638,
+      "order_id": "O202506706",
+      "line_no": "1",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 15265,
+      "order_id": "O202600760",
+      "line_no": "1",
+      "six": [
+        "FORMAT"
+      ],
+      "rules": []
+    },
+    {
+      "line": 16453,
+      "order_id": "O202609395",
+      "line_no": "1",
+      "six": [
+        "EMPTY"
+      ],
+      "rules": [
+        "R3"
+      ]
+    },
+    {
+      "line": 17907,
+      "order_id": "O202515336",
+      "line_no": "1",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 17918,
+      "order_id": "O202612890",
+      "line_no": "1",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 17961,
+      "order_id": "O202601735",
+      "line_no": "2",
+      "six": [
+        "FORMAT"
+      ],
+      "rules": []
+    },
+    {
+      "line": 18646,
+      "order_id": "O202516830",
+      "line_no": "2",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 19357,
+      "order_id": "O202513800",
+      "line_no": "3",
+      "six": [
+        "FORMAT"
+      ],
+      "rules": [
+        "R4"
+      ]
+    },
+    {
+      "line": 19803,
+      "order_id": "O202501503",
+      "line_no": "1",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 19827,
+      "order_id": "O202515885",
+      "line_no": "1",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 22243,
+      "order_id": "O202609208",
+      "line_no": "3",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 23164,
+      "order_id": "O202602481",
+      "line_no": "1",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 23736,
+      "order_id": "O202512556",
+      "line_no": "2",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 23828,
+      "order_id": "O202608533",
+      "line_no": "1",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 23910,
+      "order_id": "O202502503",
+      "line_no": "2",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 24880,
+      "order_id": "O202616964",
+      "line_no": "1",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 25237,
+      "order_id": "O202602276",
+      "line_no": "2",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 25300,
+      "order_id": "O202604594",
+      "line_no": "2",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 25333,
+      "order_id": "O202515149",
+      "line_no": "2",
+      "six": [],
+      "rules": []
+    },
+    {
+      "line": 25837,
+      "order_id": "O202600593",
+      "line_no": "2",
+      "six": [],
+      "rules": []
+    }
+  ],
+  "recon": {
+    "manual": 13,
+    "machine": 11,
+    "hit": 11,
+    "miss": [
+      15265,
+      17961
+    ],
+    "false": [],
+    "rate": 84.6
+  },
+  "channel_before": 1587,
+  "channel_after": 0,
+  "refund_rows": 200,
+  "refund_orphan": 15,
+  "refund_over": 10,
+  "c2_blacklist_null": 0,
+  "c2_pref_null": 898,
+  "dup_full": 250,
+  "fields": [
+    [
+      "orders",
+      "order_id",
+      [
+        "O202615292",
+        "O202513385"
+      ]
+    ],
+    [
+      "orders",
+      "line_no",
+      [
+        "O202615292-1"
+      ]
+    ],
+    [
+      "orders",
+      "order_date",
+      [
+        "2026-04-28",
+        "28/07/2026"
+      ]
+    ],
+    [
+      "orders",
+      "customer_id",
+      [
+        "C00459",
+        "C99999"
+      ]
+    ],
+    [
+      "orders",
+      "product_id",
+      [
+        "P0184",
+        "P9999"
+      ]
+    ],
+    [
+      "orders",
+      "discount_rate",
+      [
+        "0.16"
+      ]
+    ],
+    [
+      "orders",
+      "pay_amount",
+      [
+        "552.13"
+      ]
+    ],
+    [
+      "orders",
+      "cost_amount",
+      [
+        "497.28",
+        "(空)"
+      ]
+    ],
+    [
+      "orders",
+      "channel",
+      [
+        "电商",
+        "OFFLINE",
+        "小程序 "
+      ]
+    ],
+    [
+      "orders",
+      "store_id",
+      [
+        "(空)",
+        "S03"
+      ]
+    ],
+    [
+      "customers",
+      "register_date",
+      [
+        "2023-05-06",
+        "2025.12.13"
+      ]
+    ],
+    [
+      "products",
+      "category",
+      [
+        "个护清洁",
+        "Home Appliance"
+      ]
+    ]
+  ],
+  "recon_v2": {
+    "manual": 13,
+    "machine": 13,
+    "rate": 100.0
+  },
+  "R4b_count": 2331
+}

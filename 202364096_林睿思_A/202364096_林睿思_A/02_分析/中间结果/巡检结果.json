@@ -1,0 +1,32 @@
+{
+  "n": 25997,
+  "rule_counts": {
+    "R1": 500,
+    "R2": 1020,
+    "R3": 1327,
+    "R4": 1587,
+    "R5": 277,
+    "R6": 515,
+    "R7": 395,
+    "R8": 475,
+    "R9": 1183
+  },
+  "six_counts": {
+    "EMPTY": 2301,
+    "DUP": 500,
+    "ORPHAN": 782,
+    "FORMAT": 2331,
+    "AMOUNT": 1564,
+    "TIME": 475
+  },
+  "any_problem": 7066,
+  "dup_rows": 500,
+  "orphan_c": 277,
+  "orphan_p": 515,
+  "neg_pay": 784,
+  "zero_price": 126,
+  "qty_le0": 522,
+  "amt_bad": 395,
+  "time_invert": 282,
+  "future": 195
+}
